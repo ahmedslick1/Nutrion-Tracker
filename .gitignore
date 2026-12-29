@@ -1,0 +1,6 @@
+tracker.csv
+__pycache__
+PLAN.md
+.DS_Store
+.env
+.venv/
