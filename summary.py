@@ -1,5 +1,4 @@
 import csv
-from datetime import datetime, date
 from log import get_date
 def summary():
     calories = 0
