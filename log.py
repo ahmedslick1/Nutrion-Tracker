@@ -34,7 +34,9 @@ def get_number(prompt, optional=False):
             value = input(prompt)
             if optional == True and value.strip() == "":
                 return ""
-            return int(value)
+            if int(value) >= 0:
+                return int(value)
+            print("Enter positive number")
         except ValueError, TypeError:
             print("Enter a number")
             pass
