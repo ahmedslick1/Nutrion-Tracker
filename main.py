@@ -31,7 +31,9 @@ def main():
                     print(ret())
                     break
                 elif user_option == 4:
-                    print(summary())
+                    result = summary()
+                    for key, value in result.items():
+                        print(f'{key.capitalize()}: {value}')
                     break
                 else:
                     raise ValueError

@@ -21,7 +21,7 @@ def summary():
                 if row["sugar(g)"]:
                     sugar += int(row["sugar(g)"])
                 
-        return f"Calories: {calories}\nFat: {fat}\nCarbs: {carbs}\nProtein: {protein}\nSugar: {sugar}\nSodium: {sodium}"
+        return {"Calories": calories, "Fat": fat, "Carbs": carbs, "Protein": protein, "Sugar": sugar, "Sodium": sodium}
 
 
 if "__main__" == __name__:
