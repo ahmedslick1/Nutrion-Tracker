@@ -28,7 +28,9 @@ def main():
                     remove()
                     break
                 elif user_option == 3:
-                    print(ret())
+                    result = ret()
+                    for key, value in result.items():
+                        print(f'{key.capitalize()}: {value}')
                     break
                 elif user_option == 4:
                     result = summary()
